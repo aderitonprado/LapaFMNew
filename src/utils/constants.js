@@ -1,0 +1,43 @@
+// Color Constants
+export const COLORS = {
+  BGTOP: "#000816",
+  BGBOTTOM: "#000715",
+  CARDBG: "#1C2330",
+  PRIMARY: "#FF8A00",
+  GREEN: "#2ECC71",
+  WHITE: "#FFFFFF",
+  REDLIVE: "#FF3B30",
+  TEXTGRAY: "#AEB4C1",
+  SECONDARY: "#03DAC6",
+  TERTIARY: "#CF6679",
+  BACKGROUND: "#121212",
+  SURFACE: "#1E1E1E",
+  ERROR: "#CF6679",
+  ON_PRIMARY: "#FFFFFF",
+  ON_SECONDARY: "#000000",
+  ON_TERTIARY: "#000000",
+  ON_BACKGROUND: "#FFFFFF",
+  ON_SURFACE: "#FFFFFF",
+  ON_ERROR: "#000000",
+  GRAY_100: "#F5F5F5",
+  GRAY_200: "#EEEEEE",
+  GRAY_300: "#E0E0E0",
+  GRAY_400: "#BDBDBD",
+  GRAY_500: "#9E9E9E",
+  GRAY_600: "#757575",
+  GRAY_700: "#616161",
+  GRAY_800: "#424242",
+  GRAY_900: "#212121",
+  SUCCESS: "#4CAF50",
+  WARNING: "#FFC107",
+  INFO: "#2196F3",
+};
+
+// Spacing Constants
+export const SPACING = {
+  padding: 20,
+  gap: 16,
+  radius: 16,
+};
+
+export default { SPACING, COLORS };
